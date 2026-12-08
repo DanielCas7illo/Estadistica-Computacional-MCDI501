@@ -23,9 +23,11 @@ Variable objetivo:
 ├── F1/
 
 │   ├── F1_S1_MCDI501.ipynb
+
 ├── F2/
 
 │   └── F2_S1_MCDI501.ipynb
+
 ├── data/
 
 │   └── UCI_Credit_Card.csv
