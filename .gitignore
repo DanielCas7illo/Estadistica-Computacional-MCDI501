@@ -1,0 +1,17 @@
+code .gitignore
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+
+#Entornos virtuales
+venv/
+.venv/
+
+#VS Code
+
+.vscode/
+
