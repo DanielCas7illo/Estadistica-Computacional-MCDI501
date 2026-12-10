@@ -28,6 +28,10 @@ Variable objetivo:
 
 │   └── F2_S1_MCDI501.ipynb
 
+├── F3/
+
+│   └── F3_S2_MCDI501.ipynb
+
 ├── data/
 
 │   └── UCI_Credit_Card.csv
@@ -36,7 +40,9 @@ Variable objetivo:
 
 └── requirements.txt
 
-### Análisis desarrollados
+## Análisis desarrollados
+
+### Sumativa 1. Análisis Exploratorio e Inferencial
 - Estadística descriptiva
 - Clasificación de variables
 - Calidad de datos
@@ -49,13 +55,29 @@ Variable objetivo:
 - Intervalos de confianza al 95%
 - Prueba t de Welch
 - Prueba Chi-cuadrado de independencia
+
+### Sumativa 2. Validación, simulación y remuestreo
+- Bootstrap no paramétrico con 10.000 remuestras
+- Intervalos de confianza Percentil y BCa
+- Validación de pruebas mediante permutación
+- Evaluación de estabilidad de correlaciones
+- Simulación Monte Carlo de una cartera de créditos
+- Análisis del efecto del tamaño muestral
+- Estimación de error mediante Jackknife
+- Análisis de robustez frente a valores extremos
+- Reporte de resultados validados para futuras etapas de modelamiento
+- 
 # Instalar dependencias
 pip install -r requirements.txt
 #Ejecución
-Jupyter Notebook
-Luego abrir:
-F2/F2_S1_MCDI501.ipynb
 
+Sumativa 1:
+jupyter notebook F2/F2_S1_MCDI501.ipynb
+
+Sumativa 2:
+jupyter notebook F3/F3_S2_MCDI501.ipynb
+
+## Autor
 Daniel Esteban Castillo Paillamil
 
 Magíster en Ciencia de Datos e Inteligencia Artificial
