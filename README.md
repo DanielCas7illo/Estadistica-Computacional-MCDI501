@@ -32,13 +32,25 @@ Variable objetivo:
 
 │   └── F3_S2_MCDI501.ipynb
 
+├── F4/
+
+│   └── F4_S3_MCDI501.ipynb
+
 ├── data/
 
 │   └── UCI_Credit_Card.csv
 
-├── README.md
+├── docs/
 
-└── requirements.txt
+│   └── Formativa2_Informe_Final_Daniel_Castillo.pdf
+│   └── Sumativa1_Analisis_Exploratorio_Inferencial_MCDI501.pdf
+│   └── Sumativa2_Validación_Simulación_Remuestreo_Daniel_Castillo.pdf
+│   └── Sumativa3_Modelamiento_Predictivo_Integrado_Daniel_Castillo.pdf
+
+├── .gitignore
+├── README.md
+├── .requirements
+
 
 ## Análisis desarrollados
 
@@ -66,7 +78,28 @@ Variable objetivo:
 - Estimación de error mediante Jackknife
 - Análisis de robustez frente a valores extremos
 - Reporte de resultados validados para futuras etapas de modelamiento
-- 
+
+### Sumativa 3. Modelamiento predictivo integrado
+- Manejo de datos faltantes
+- Clasificación mediante regresión logística
+- Selección de variables y construcción de modelos
+- Evaluación de estabilidad mediante bootstrap
+- Diagnóstico y evaluación predictiva
+- Diagnósticos complementarios
+- Evaluación modelo con ponderación de clases
+- Análisis comparativo
+- Síntesis
+  
+## Conclusiones generales
+
+El proyecto permitió integrar herramientas estadísticas y computacionales para analizar el incumplimiento de pago en clientes de tarjetas de crédito.
+
+Los resultados evidenciaron la importancia del historial de pagos y del límite de crédito como variables asociadas al incumplimiento.
+
+Asimismo, las técnicas de remuestreo y simulación permitieron evaluar la estabilidad de las estimaciones, mientras que los modelos de regresión logística facilitaron la construcción de una herramienta predictiva para el análisis del riesgo crediticio.
+
+Finalmente, se identificaron limitaciones en la detección de clientes incumplidores, por lo que se reconoce la necesidad de continuar mejorando el desempeño del modelo antes de su aplicación en decisiones crediticias reales.
+  
 # Instalar dependencias
 pip install -r requirements.txt
 #Ejecución
@@ -76,6 +109,9 @@ jupyter notebook F2/F2_S1_MCDI501.ipynb
 
 Sumativa 2:
 jupyter notebook F3/F3_S2_MCDI501.ipynb
+
+Sumativa 3:
+jupyter notebook F4/F4_S3_MCDI501.ipynb
 
 ## Autor
 Daniel Esteban Castillo Paillamil
